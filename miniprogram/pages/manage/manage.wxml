@@ -1,0 +1,59 @@
+<view class="page-shell">
+  <view wx:if="{{loading}}" class="status-box">
+    <text>正在加载管理数据...</text>
+  </view>
+
+  <button class="seed-button" bindtap="handleBootstrapDefaults">补充默认分类和标签</button>
+
+  <view class="manage-section">
+    <view class="section-head">
+      <text class="section-title">我的资料</text>
+      <button size="mini" bindtap="handleCreateMaterial">新建</button>
+    </view>
+    <view wx:if="{{materials.length === 0}}" class="empty-manage-box">
+      <text class="empty-manage-title">还没有资料</text>
+      <text class="empty-manage-copy">先新建一条资料，再回来统一管理。</text>
+    </view>
+    <block wx:for="{{materials}}" wx:key="_id">
+      <view class="material-row">
+        <view class="material-main">
+          <text class="material-title">{{item.title}}</text>
+          <text class="material-meta">{{item.categoryName}} · {{item.statusText}} · {{item.updatedAtText}}</text>
+        </view>
+        <button size="mini" data-id="{{item._id}}" bindtap="handleEditMaterial">编辑</button>
+      </view>
+    </block>
+  </view>
+
+  <view class="manage-section">
+    <view class="section-head">
+      <text class="section-title">分类管理</text>
+      <button size="mini" bindtap="handleAddCategory">新增</button>
+    </view>
+    <block wx:for="{{categories}}" wx:key="_id">
+      <view class="row">
+        <text>{{item.name}}</text>
+        <view class="row-actions">
+          <button size="mini" data-id="{{item._id}}" bindtap="handleRenameCategory">重命名</button>
+          <button size="mini" data-id="{{item._id}}" bindtap="handleDeleteCategory">删除</button>
+        </view>
+      </view>
+    </block>
+  </view>
+
+  <view class="manage-section">
+    <view class="section-head">
+      <text class="section-title">标签管理</text>
+      <button size="mini" bindtap="handleAddTag">新增</button>
+    </view>
+    <block wx:for="{{tags}}" wx:key="_id">
+      <view class="row">
+        <text>{{item.name}}</text>
+        <view class="row-actions">
+          <button size="mini" data-id="{{item._id}}" bindtap="handleRenameTag">重命名</button>
+          <button size="mini" data-id="{{item._id}}" bindtap="handleDeleteTag">删除</button>
+        </view>
+      </view>
+    </block>
+  </view>
+</view>

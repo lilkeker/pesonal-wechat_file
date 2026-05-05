@@ -1,0 +1,12 @@
+<view class="card" bindtap="handleTap">
+  <view class="card-top">
+    <text class="card-title">{{material.title}}</text>
+    <text class="card-status">{{material.statusText}}</text>
+  </view>
+  <text class="card-summary">{{material.summary}}</text>
+  <view class="card-meta">
+    <text>{{material.categoryName || '未分类'}}</text>
+    <text>{{material.updatedAtText}}</text>
+  </view>
+</view>
+

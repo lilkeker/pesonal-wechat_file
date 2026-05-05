@@ -1,0 +1,17 @@
+{
+  "pages": [
+    "miniprogram/pages/index/index",
+    "miniprogram/pages/editor/editor",
+    "miniprogram/pages/detail/detail",
+    "miniprogram/pages/manage/manage"
+  ],
+  "window": {
+    "navigationBarTitleText": "资料中转站",
+    "navigationBarBackgroundColor": "#f7f4ec",
+    "backgroundColor": "#f7f4ec",
+    "navigationBarTextStyle": "black"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
+

@@ -1,0 +1,41 @@
+<view class="page-shell">
+  <view class="hero">
+    <view>
+      <text class="hero-label">资料中转站</text>
+      <text class="hero-title">把常发资料整理成一套顺手的微信入口</text>
+    </view>
+    <button class="manage-button" size="mini" bindtap="goToManage">管理</button>
+  </view>
+
+  <view class="search-box">
+    <input class="search-input" placeholder="搜索标题、简介或正文" value="{{keyword}}" bindinput="handleKeywordInput" confirm-type="search" bindconfirm="handleSearchConfirm" />
+    <button class="search-button" size="mini" bindtap="handleSearchConfirm">搜索</button>
+  </view>
+
+  <filter-bar
+    categories="{{categories}}"
+    tags="{{tags}}"
+    selectedCategoryId="{{selectedCategoryId}}"
+    selectedTagIds="{{selectedTagIds}}"
+    bindcategorychange="handleCategoryChange"
+    bindtagchange="handleTagChange"
+  />
+
+  <button class="create-button" bindtap="goToEditor">新建资料</button>
+
+  <view wx:if="{{loading}}" class="status-box">
+    <text>正在加载资料...</text>
+  </view>
+
+  <view wx:elif="{{materials.length > 0}}">
+    <block wx:for="{{materials}}" wx:key="_id">
+      <material-card material="{{item}}" bindcardtap="handleCardTap" />
+    </block>
+  </view>
+
+  <view wx:else>
+    <empty-state title="{{emptyState.title}}" description="{{emptyState.description}}" />
+    <button wx:if="{{emptyState.showClearAction}}" class="ghost-button" bindtap="clearFilters">清空筛选</button>
+    <button wx:else class="ghost-button" bindtap="goToEditor">去新建第一条资料</button>
+  </view>
+</view>

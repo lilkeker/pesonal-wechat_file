@@ -1,0 +1,84 @@
+.page-shell {
+  padding: 32rpx;
+}
+
+.manage-section {
+  margin-bottom: 32rpx;
+  padding: 24rpx;
+  border-radius: 28rpx;
+  background: #fffdf7;
+}
+
+.status-box {
+  margin-bottom: 24rpx;
+  padding: 24rpx;
+  border-radius: 24rpx;
+  background: #fff3dd;
+  color: #7a5a35;
+}
+
+.seed-button {
+  margin-bottom: 24rpx;
+  background: #efe4d5;
+  color: #6f4c2d;
+}
+
+.section-head,
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.section-head {
+  margin-bottom: 16rpx;
+}
+
+.section-title {
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.row,
+.material-row {
+  padding: 16rpx 0;
+}
+
+.material-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+}
+
+.material-main {
+  flex: 1;
+}
+
+.material-title,
+.material-meta,
+.empty-manage-title,
+.empty-manage-copy {
+  display: block;
+}
+
+.material-title,
+.empty-manage-title {
+  font-weight: 700;
+}
+
+.material-meta,
+.empty-manage-copy {
+  margin-top: 8rpx;
+  color: #7c6650;
+  font-size: 24rpx;
+}
+
+.empty-manage-box {
+  padding: 12rpx 0;
+}
+
+.row-actions {
+  display: flex;
+  gap: 12rpx;
+}

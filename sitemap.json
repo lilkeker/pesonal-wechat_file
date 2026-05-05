@@ -1,0 +1,10 @@
+{
+  "desc": "资料中转站小程序 sitemap",
+  "rules": [
+    {
+      "action": "allow",
+      "page": "*"
+    }
+  ]
+}
+

@@ -1,0 +1,42 @@
+<view wx:if="{{loading}}" class="page-shell">
+  <text class="empty-title">正在加载资料...</text>
+</view>
+
+<view wx:elif="{{notFound}}" class="page-shell">
+  <text class="empty-title">资料已下线</text>
+  <text class="empty-copy">当前资料不存在、未发布，或你没有访问权限。</text>
+</view>
+
+<view wx:elif="{{material}}" class="page-shell">
+  <text class="detail-title">{{material.title}}</text>
+  <text class="detail-summary">{{material.summary}}</text>
+  <view class="meta-group">
+    <text class="meta-pill">{{material.typeLabel}}</text>
+    <text class="meta-pill">{{material.categoryName}}</text>
+    <block wx:for="{{material.tagNames}}" wx:key="*this">
+      <text class="meta-pill meta-pill-light">{{item}}</text>
+    </block>
+  </view>
+  <text class="detail-meta">更新于 {{material.updatedAtText}}</text>
+
+  <image wx:if="{{material.coverImage}}" class="detail-cover" src="{{material.coverImage}}" mode="widthFix" />
+
+  <view wx:if="{{material.type === 'link' && material.linkUrl}}" class="type-card">
+    <text class="type-card-label">链接地址</text>
+    <text class="type-card-value">{{material.linkUrl}}</text>
+    <button class="link-button" size="mini" bindtap="handleCopyLink">复制链接</button>
+  </view>
+
+  <view wx:elif="{{material.type === 'file_ref'}}" class="type-card">
+    <text class="type-card-label">文件获取说明</text>
+    <text class="detail-content">{{material.content}}</text>
+  </view>
+
+  <view wx:else class="type-card">
+    <text class="type-card-label">资料内容</text>
+    <text class="detail-content">{{material.content}}</text>
+  </view>
+
+  <button wx:if="{{isOwner}}" class="primary-button" bindtap="handleEdit">编辑资料</button>
+  <button wx:if="{{material.isPublished}}" open-type="share" class="secondary-button">分享资料</button>
+</view>

@@ -1,0 +1,68 @@
+.page-shell {
+  padding: 32rpx;
+}
+
+.hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24rpx;
+  margin-bottom: 28rpx;
+}
+
+.hero-label {
+  display: block;
+  margin-bottom: 12rpx;
+  color: #8b6b4a;
+  font-size: 22rpx;
+  letter-spacing: 4rpx;
+}
+
+.hero-title {
+  display: block;
+  font-size: 42rpx;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.manage-button {
+  background: #efe4d5;
+  color: #704d2d;
+}
+
+.search-box {
+  display: flex;
+  gap: 16rpx;
+  margin-bottom: 24rpx;
+}
+
+.search-input {
+  flex: 1;
+  padding: 24rpx;
+  border-radius: 24rpx;
+  background: #fffdf7;
+}
+
+.search-button,
+.create-button {
+  background: #c97932;
+  color: #fff;
+}
+
+.create-button {
+  margin-bottom: 24rpx;
+}
+
+.status-box {
+  margin-bottom: 24rpx;
+  padding: 24rpx;
+  border-radius: 24rpx;
+  background: #fff3dd;
+  color: #7a5a35;
+}
+
+.ghost-button {
+  margin-top: 20rpx;
+  background: #efe4d5;
+  color: #6f4c2d;
+}

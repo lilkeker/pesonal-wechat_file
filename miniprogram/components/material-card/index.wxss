@@ -1,0 +1,37 @@
+.card {
+  margin-bottom: 24rpx;
+  padding: 28rpx;
+  border-radius: 28rpx;
+  background: #fffdf7;
+  box-shadow: 0 12rpx 28rpx rgba(91, 57, 24, 0.08);
+}
+
+.card-top,
+.card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-title {
+  font-size: 32rpx;
+  font-weight: 700;
+}
+
+.card-status {
+  color: #b56b2b;
+  font-size: 24rpx;
+}
+
+.card-summary {
+  display: block;
+  margin: 16rpx 0 20rpx;
+  color: #6a5b4a;
+  line-height: 1.6;
+}
+
+.card-meta {
+  color: #8f816f;
+  font-size: 22rpx;
+}
+

@@ -1,0 +1,5 @@
+<view class="empty-box">
+  <text class="empty-title">{{title}}</text>
+  <text class="empty-desc">{{description}}</text>
+</view>
+

@@ -1,0 +1,20 @@
+.empty-box {
+  padding: 56rpx 32rpx;
+  border-radius: 28rpx;
+  background: #fffdf7;
+  text-align: center;
+}
+
+.empty-title {
+  display: block;
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.empty-desc {
+  display: block;
+  margin-top: 16rpx;
+  color: #7b6a56;
+  line-height: 1.6;
+}
+

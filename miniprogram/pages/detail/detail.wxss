@@ -1,0 +1,90 @@
+.page-shell {
+  padding: 32rpx;
+}
+
+.detail-title {
+  display: block;
+  font-size: 40rpx;
+  font-weight: 700;
+  margin-bottom: 16rpx;
+}
+
+.detail-summary,
+.detail-meta,
+.detail-content,
+.empty-title,
+.empty-copy {
+  display: block;
+  margin-bottom: 16rpx;
+}
+
+.detail-content {
+  line-height: 1.8;
+  white-space: pre-wrap;
+}
+
+.meta-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+  margin-bottom: 16rpx;
+}
+
+.meta-pill {
+  padding: 10rpx 18rpx;
+  border-radius: 999rpx;
+  background: #e6d5bc;
+  color: #6f4c2d;
+  font-size: 22rpx;
+}
+
+.meta-pill-light {
+  background: #f4ecdf;
+}
+
+.detail-cover {
+  width: 100%;
+  margin-bottom: 20rpx;
+  border-radius: 24rpx;
+}
+
+.type-card {
+  margin-bottom: 24rpx;
+  padding: 24rpx;
+  border-radius: 28rpx;
+  background: #fffdf7;
+}
+
+.type-card-label {
+  display: block;
+  margin-bottom: 12rpx;
+  color: #7f5d39;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.type-card-value {
+  display: block;
+  margin-bottom: 16rpx;
+  color: #4e3c2b;
+  word-break: break-all;
+}
+
+.link-button {
+  width: fit-content;
+  margin-left: 0;
+  background: #efe4d5;
+  color: #6f4c2d;
+}
+
+.primary-button {
+  margin-top: 24rpx;
+  background: #c97932;
+  color: #fff;
+}
+
+.secondary-button {
+  margin-top: 16rpx;
+  background: #efe4d5;
+  color: #6f4c2d;
+}

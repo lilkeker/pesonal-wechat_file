@@ -1,0 +1,6 @@
+page {
+  background: #f7f4ec;
+  color: #1f1c16;
+  font-family: Arial, sans-serif;
+}
+

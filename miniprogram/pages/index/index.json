@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "资料首页",
+  "usingComponents": {
+    "material-card": "/miniprogram/components/material-card/index",
+    "filter-bar": "/miniprogram/components/filter-bar/index",
+    "empty-state": "/miniprogram/components/empty-state/index"
+  }
+}

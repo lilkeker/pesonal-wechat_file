@@ -1,0 +1,82 @@
+.page-shell {
+  padding: 32rpx;
+}
+
+.field {
+  margin-bottom: 24rpx;
+  padding: 24rpx;
+  border-radius: 24rpx;
+  background: #fffdf7;
+}
+
+.guide-box {
+  margin-bottom: 24rpx;
+  padding: 24rpx;
+  border-radius: 24rpx;
+  background: #fff3dd;
+}
+
+.guide-title {
+  display: block;
+  margin-bottom: 12rpx;
+  color: #6b4e2f;
+  font-size: 28rpx;
+  font-weight: 700;
+}
+
+.guide-copy {
+  display: block;
+  color: #7a6246;
+  line-height: 1.6;
+}
+
+.textarea {
+  min-height: 160rpx;
+}
+
+.content {
+  min-height: 320rpx;
+}
+
+.picker {
+  color: #6a5b4a;
+}
+
+.tag-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+  margin-bottom: 24rpx;
+}
+
+.tag-pill {
+  padding: 12rpx 20rpx;
+  border-radius: 999rpx;
+  background: #f0e5d8;
+  color: #6c5847;
+  font-size: 24rpx;
+}
+
+.tag-pill-active {
+  background: #c97932;
+  color: #fff;
+}
+
+.switch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24rpx;
+}
+
+.primary-button {
+  margin-top: 24rpx;
+  background: #c97932;
+  color: #fff;
+}
+
+.danger-button {
+  margin-top: 16rpx;
+  background: #efe4db;
+  color: #8b3a2f;
+}

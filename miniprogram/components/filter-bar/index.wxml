@@ -1,0 +1,24 @@
+<view class="filter-panel">
+  <view class="filter-group">
+    <text class="filter-label">分类</text>
+    <scroll-view class="filter-scroll" scroll-x="true" enable-flex="true">
+      <view class="pill-row">
+        <view class="pill {{selectedCategoryId === '' ? 'pill-active' : ''}}" data-id="" bindtap="onCategoryTap">全部</view>
+        <block wx:for="{{categories}}" wx:key="_id">
+          <view class="pill {{selectedCategoryId === item._id ? 'pill-active' : ''}}" data-id="{{item._id}}" bindtap="onCategoryTap">{{item.name}}</view>
+        </block>
+      </view>
+    </scroll-view>
+  </view>
+
+  <view class="filter-group">
+    <text class="filter-label">标签</text>
+    <scroll-view class="filter-scroll" scroll-x="true" enable-flex="true">
+      <view class="pill-row">
+        <block wx:for="{{tags}}" wx:key="_id">
+          <view class="pill {{item.active ? 'pill-active' : ''}}" data-id="{{item._id}}" bindtap="onTagTap">{{item.name}}</view>
+        </block>
+      </view>
+    </scroll-view>
+  </view>
+</view>

@@ -1,0 +1,28 @@
+<view class="page-shell">
+  <view wx:if="{{!form.id}}" class="guide-box">
+    <text class="guide-title">先整理好一条资料，再决定是否发布</text>
+    <text class="guide-copy">资料保存后可以继续编辑；打开“发布”开关后，才会对外分享详情页。</text>
+  </view>
+
+  <input class="field" placeholder="标题" value="{{form.title}}" data-field="title" bindinput="handleInput" />
+  <textarea class="field textarea" placeholder="简介" value="{{form.summary}}" data-field="summary" bindinput="handleInput" />
+  <picker mode="selector" range="{{categories}}" range-key="name" bindchange="handleCategoryChange">
+    <view class="field picker">{{selectedCategoryName || '选择分类'}}</view>
+  </picker>
+  <picker mode="selector" range="{{typeOptions}}" range-key="label" bindchange="handleTypeChange">
+    <view class="field picker">{{selectedTypeLabel || '选择资料类型'}}</view>
+  </picker>
+  <input class="field" placeholder="封面图 URL（可选）" value="{{form.coverImage}}" data-field="coverImage" bindinput="handleInput" />
+  <view class="tag-group">
+    <block wx:for="{{tags}}" wx:key="_id">
+      <view class="tag-pill {{item.active ? 'tag-pill-active' : ''}}" data-id="{{item._id}}" bindtap="handleTagTap">{{item.name}}</view>
+    </block>
+  </view>
+  <textarea class="field textarea content" placeholder="正文内容" value="{{form.content}}" data-field="content" bindinput="handleInput" />
+  <view class="switch-row">
+    <text>发布后可分享给别人查看</text>
+    <switch checked="{{form.isPublished}}" bindchange="handlePublishChange" />
+  </view>
+  <button class="primary-button" bindtap="handleSubmit" loading="{{submitting}}" disabled="{{submitButton.disabled}}">{{submitButton.text}}</button>
+  <button wx:if="{{form.id}}" class="danger-button" bindtap="handleDelete">删除资料</button>
+</view>
